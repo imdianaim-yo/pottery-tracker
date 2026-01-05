@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pottery Tracker</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🏺 Pottery Tracker</h1>
+            <p class="subtitle">Organize your pottery pieces and track their progress</p>
+        </header>
+
+        <div class="add-piece-section">
+            <button class="add-btn" id="addPieceBtn">+ Add New Piece</button>
+        </div>
+
+        <div class="stages-container" id="stagesContainer">
+            <!-- Stages will be dynamically generated -->
+        </div>
+    </div>
+
+    <!-- Modal for adding/editing pieces -->
+    <div class="modal" id="pieceModal">
+        <div class="modal-content">
+            <span class="close" id="closeModal">&times;</span>
+            <h2 id="modalTitle">Add New Pottery Piece</h2>
+            <form id="pieceForm">
+                <div class="form-group">
+                    <label for="pieceName">Piece Name</label>
+                    <input type="text" id="pieceName" required placeholder="e.g., Large Bowl, Vase #1">
+                </div>
+                <div class="form-group">
+                    <label for="pieceDescription">Description (optional)</label>
+                    <textarea id="pieceDescription" rows="3" placeholder="Notes about this piece..."></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="pieceDate">Date Started</label>
+                    <input type="date" id="pieceDate" required>
+                </div>
+                <div class="form-actions">
+                    <button type="button" class="btn-cancel" id="cancelBtn">Cancel</button>
+                    <button type="submit" class="btn-submit">Save</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
